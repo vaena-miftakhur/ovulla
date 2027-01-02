@@ -1,0 +1,643 @@
+{
+  "users": [
+    {
+      "id": "usr-001",
+      "nama": "Aulia Putri",
+      "email": "aulia@mail.com",
+      "no_telepon": "081234567890",
+      "tanggal_lahir": "2002-05-14",
+      "usia": 24,
+      "mode_aktif": "promil",
+      "panjang_siklus": 28,
+      "durasi_haid": 5,
+      "tanggal_haid_terakhir": "2026-12-08",
+      "pola_siklus": "Teratur",
+      "status": "Aktif",
+      "konsultasi_terakhir": "18 Desember 2026",
+      "bidan_id": "bdn-001",
+      "notifikasi_aktif": true
+    },
+    {
+      "id": "usr-002",
+      "nama": "Rina Marlina",
+      "email": "rina@mail.com",
+      "no_telepon": "082345678901",
+      "tanggal_lahir": "1999-08-21",
+      "usia": 27,
+      "mode_aktif": "menstruasi",
+      "panjang_siklus": 34,
+      "durasi_haid": 6,
+      "tanggal_haid_terakhir": "2026-12-02",
+      "pola_siklus": "Tidak Teratur",
+      "status": "Aktif",
+      "konsultasi_terakhir": "17 Desember 2026",
+      "bidan_id": "bdn-001",
+      "notifikasi_aktif": true
+    },
+    {
+      "id": "usr-003",
+      "nama": "Salsa Bila",
+      "email": "salsa@mail.com",
+      "no_telepon": "083456789012",
+      "tanggal_lahir": "2004-02-11",
+      "usia": 22,
+      "mode_aktif": "kontrasepsi",
+      "panjang_siklus": 28,
+      "durasi_haid": 5,
+      "tanggal_haid_terakhir": "2026-12-05",
+      "pola_siklus": "Teratur",
+      "status": "Aktif",
+      "konsultasi_terakhir": "16 Desember 2026",
+      "bidan_id": "bdn-003",
+      "notifikasi_aktif": true
+    },
+    {
+      "id": "usr-004",
+      "nama": "Nadia Amelia",
+      "email": "nadia@mail.com",
+      "no_telepon": "084567890123",
+      "tanggal_lahir": "2001-11-03",
+      "usia": 25,
+      "mode_aktif": "menstruasi",
+      "panjang_siklus": 36,
+      "durasi_haid": 7,
+      "tanggal_haid_terakhir": "2026-11-28",
+      "pola_siklus": "Tidak Teratur",
+      "status": "Aktif",
+      "konsultasi_terakhir": "15 Desember 2026",
+      "bidan_id": "bdn-001",
+      "notifikasi_aktif": true
+    },
+    {
+      "id": "usr-005",
+      "nama": "Rani Oktavia",
+      "email": "rani@mail.com",
+      "no_telepon": "085678901234",
+      "tanggal_lahir": "1997-04-19",
+      "usia": 29,
+      "mode_aktif": "kontrasepsi",
+      "panjang_siklus": 29,
+      "durasi_haid": 5,
+      "tanggal_haid_terakhir": "2026-12-01",
+      "pola_siklus": "Teratur",
+      "status": "Tidak Aktif",
+      "konsultasi_terakhir": "10 Desember 2026",
+      "bidan_id": "bdn-003",
+      "notifikasi_aktif": false
+    }
+  ],
+  "bidan_mitra": [
+    {
+      "id": "bdn-001",
+      "nama": "Bidan Siti Rahma, S.Tr.Keb",
+      "email": "siti.rahma@ovulla.id",
+      "no_str": "STR-3328-2026-01",
+      "lokasi_praktik": "Tegal",
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "bdn-002",
+      "nama": "Bidan Dewi Lestari, A.Md.Keb",
+      "email": "dewi.lestari@ovulla.id",
+      "no_str": "STR-3328-2026-02",
+      "lokasi_praktik": "Slawi",
+      "status": "Menunggu"
+    },
+    {
+      "id": "bdn-003",
+      "nama": "Bidan Nadia Putri, S.Tr.Keb",
+      "email": "nadia.putri@ovulla.id",
+      "no_str": "STR-3328-2026-03",
+      "lokasi_praktik": "Brebes",
+      "status": "Terverifikasi"
+    }
+  ],
+  "modes": [
+    {
+      "id": "mode-001",
+      "kode": "menstruasi",
+      "nama": "Menstruasi",
+      "deskripsi": "Pelacakan siklus, analisis pola haid, dan skrining PCOS.",
+      "aktif": true
+    },
+    {
+      "id": "mode-002",
+      "kode": "promil",
+      "nama": "Promil",
+      "deskripsi": "Kalender masa subur, pedoman kehamilan, dan evaluasi kesuburan pria.",
+      "aktif": true
+    },
+    {
+      "id": "mode-003",
+      "kode": "kontrasepsi",
+      "nama": "Kontrasepsi",
+      "deskripsi": "Panduan pencegahan kehamilan dan informasi alat KB.",
+      "aktif": true
+    }
+  ],
+  "fase_siklus": [
+    {
+      "id": "fase-001",
+      "kode": "menstruasi",
+      "nama": "Fase Menstruasi",
+      "hari_mulai": 1,
+      "hari_selesai": 5,
+      "rentang_hari": "Hari 1 - 5",
+      "ringkasan": "Peluruhan dinding rahim disertai perdarahan haid."
+    },
+    {
+      "id": "fase-002",
+      "kode": "folikular",
+      "nama": "Fase Folikular",
+      "hari_mulai": 6,
+      "hari_selesai": 13,
+      "rentang_hari": "Hari 6 - 13",
+      "ringkasan": "Tubuh mempersiapkan sel telur untuk dilepaskan."
+    },
+    {
+      "id": "fase-003",
+      "kode": "ovulasi",
+      "nama": "Fase Ovulasi",
+      "hari_mulai": 14,
+      "hari_selesai": 14,
+      "rentang_hari": "Hari 14",
+      "ringkasan": "Pelepasan sel telur matang, masa paling subur."
+    },
+    {
+      "id": "fase-004",
+      "kode": "luteal",
+      "nama": "Fase Luteal",
+      "hari_mulai": 15,
+      "hari_selesai": 28,
+      "rentang_hari": "Hari 15 - 28",
+      "ringkasan": "Penebalan dinding rahim menjelang kehamilan atau haid berikutnya."
+    }
+  ],
+  "alat_kb": [
+    {
+      "id": "kb-001",
+      "kode": "pil_kb",
+      "nama": "Pil KB Kombinasi",
+      "kategori": "Hormonal",
+      "efektivitas": "91% - 99%",
+      "deskripsi": "Pil kontrasepsi hormonal yang perlu dikonsumsi rutin setiap hari di jam yang sama.",
+      "interval_hari": 1
+    },
+    {
+      "id": "kb-002",
+      "kode": "iud_nonhormonal",
+      "nama": "IUD (Spiral)",
+      "kategori": "Non-Hormonal",
+      "efektivitas": "99%",
+      "deskripsi": "Alat kontrasepsi yang dipasang di dalam rahim oleh tenaga kesehatan terlatih.",
+      "interval_hari": 1825
+    },
+    {
+      "id": "kb-003",
+      "kode": "kondom",
+      "nama": "Kondom",
+      "kategori": "Barier",
+      "efektivitas": "85% - 98%",
+      "deskripsi": "Metode kontrasepsi penghalang yang juga membantu mengurangi risiko infeksi menular seksual.",
+      "interval_hari": 1
+    },
+    {
+      "id": "kb-004",
+      "kode": "suntik_kb",
+      "nama": "Suntik KB 3 Bulan",
+      "kategori": "Hormonal",
+      "efektivitas": "94% - 99%",
+      "deskripsi": "Kontrasepsi suntik berkala sesuai jadwal 12 minggu (84 hari).",
+      "interval_hari": 84
+    },
+    {
+      "id": "kb-005",
+      "kode": "implan",
+      "nama": "Implan",
+      "kategori": "Hormonal",
+      "efektivitas": "99%",
+      "deskripsi": "Susuk kontrasepsi jangka panjang yang dipasang di bawah kulit lengan.",
+      "interval_hari": 1095
+    },
+    {
+      "id": "kb-006",
+      "kode": "metode_operasi",
+      "nama": "Metode Operasi",
+      "kategori": "Permanen",
+      "efektivitas": "99%",
+      "deskripsi": "Kontrasepsi permanen melalui prosedur medis sesuai konsultasi dokter.",
+      "interval_hari": 0
+    }
+  ],
+  "rekomendasi_kb": [
+    {
+      "id": "rkb-001",
+      "user_id": "usr-001",
+      "pasien_nama": "Aulia Putri",
+      "bidan_id": "bdn-001",
+      "alat_kb_id": "kb-001",
+      "metode_kb": "Pil KB Kombinasi",
+      "kategori": "Hormonal",
+      "deskripsi": "Pil KB merupakan metode kontrasepsi hormonal yang perlu dikonsumsi secara teratur sesuai petunjuk tenaga kesehatan.",
+      "catatan_bidan": "Pasien disarankan berkonsultasi terlebih dahulu untuk memastikan kesesuaian metode dengan kondisi kesehatannya.",
+      "tanggal_iso": "2026-12-18",
+      "tanggal_label": "18 Desember 2026",
+      "status": "Diberikan"
+    },
+    {
+      "id": "rkb-002",
+      "user_id": "usr-002",
+      "pasien_nama": "Rina Marlina",
+      "bidan_id": "bdn-001",
+      "alat_kb_id": "kb-003",
+      "metode_kb": "Kondom",
+      "kategori": "Barier",
+      "deskripsi": "Kondom merupakan metode kontrasepsi penghalang yang juga membantu mengurangi risiko penularan infeksi menular seksual.",
+      "catatan_bidan": "Berikan edukasi mengenai penggunaan yang benar dan konsisten.",
+      "tanggal_iso": "2026-12-17",
+      "tanggal_label": "17 Desember 2026",
+      "status": "Diberikan"
+    },
+    {
+      "id": "rkb-003",
+      "user_id": "usr-003",
+      "pasien_nama": "Salsa Bila",
+      "bidan_id": "bdn-003",
+      "alat_kb_id": "kb-002",
+      "metode_kb": "IUD (Spiral)",
+      "kategori": "Non-Hormonal",
+      "deskripsi": "IUD merupakan alat kontrasepsi yang dipasang di dalam rahim oleh tenaga kesehatan terlatih.",
+      "catatan_bidan": "Pasien perlu mendapatkan konsultasi dan pemeriksaan sebelum menentukan pilihan.",
+      "tanggal_iso": "2026-12-16",
+      "tanggal_label": "16 Desember 2026",
+      "status": "Menunggu"
+    }
+  ],
+  "konsultasi": [
+    {
+      "id": "kns-001",
+      "user_id": "usr-001",
+      "pasien_nama": "Aulia Putri",
+      "bidan_id": "bdn-001",
+      "nama_bidan": "Bidan Siti Rahma, S.Tr.Keb",
+      "tanggal_iso": "2026-12-18",
+      "tanggal_label": "18 Desember 2026",
+      "waktu": "09.00",
+      "topik": "Konsultasi Siklus & Program Hamil",
+      "status": "Selesai",
+      "catatan": "Diskusi mengenai persiapan kehamilan, pemantauan masa subur, serta pentingnya menjaga asupan nutrisi."
+    },
+    {
+      "id": "kns-002",
+      "user_id": "usr-002",
+      "pasien_nama": "Rina Marlina",
+      "bidan_id": "bdn-001",
+      "nama_bidan": "Bidan Siti Rahma, S.Tr.Keb",
+      "tanggal_iso": "2026-12-17",
+      "tanggal_label": "17 Desember 2026",
+      "waktu": "10.30",
+      "topik": "Konsultasi Siklus Menstruasi",
+      "status": "Selesai",
+      "catatan": "Pasien mengalami siklus menstruasi yang tidak teratur. Disarankan mencatat tanggal menstruasi secara rutin dan menjaga pola hidup sehat."
+    },
+    {
+      "id": "kns-003",
+      "user_id": "usr-003",
+      "pasien_nama": "Salsa Bila",
+      "bidan_id": "bdn-003",
+      "nama_bidan": "Bidan Nadia Putri, S.Tr.Keb",
+      "tanggal_iso": "2026-12-16",
+      "tanggal_label": "16 Desember 2026",
+      "waktu": "13.00",
+      "topik": "Konsultasi Kontrasepsi",
+      "status": "Menunggu",
+      "catatan": "Pasien mendapatkan edukasi mengenai beberapa pilihan metode kontrasepsi. Pemilihan metode perlu disesuaikan dengan kondisi kesehatan."
+    },
+    {
+      "id": "kns-004",
+      "user_id": "usr-004",
+      "pasien_nama": "Nadia Amelia",
+      "bidan_id": "bdn-001",
+      "nama_bidan": "Bidan Siti Rahma, S.Tr.Keb",
+      "tanggal_iso": "2026-12-15",
+      "tanggal_label": "15 Desember 2026",
+      "waktu": "14.00",
+      "topik": "Penanganan Gejala PCOS & Pola Makan",
+      "status": "Dibatalkan",
+      "catatan": "Konsultasi dibatalkan oleh pasien."
+    },
+    {
+      "id": "kns-005",
+      "user_id": "usr-005",
+      "pasien_nama": "Rani Oktavia",
+      "bidan_id": "bdn-003",
+      "nama_bidan": "Bidan Nadia Putri, S.Tr.Keb",
+      "tanggal_iso": "2026-12-10",
+      "tanggal_label": "10 Desember 2026",
+      "waktu": "09.30",
+      "topik": "Pemantauan Siklus Menstruasi",
+      "status": "Selesai",
+      "catatan": "Pasien diberikan edukasi mengenai fase siklus menstruasi dan cara melakukan pemantauan secara mandiri."
+    }
+  ],
+  "edukasi_bidan": [
+    {
+      "id": "edu-001",
+      "user_id": "usr-001",
+      "pasien_nama": "Aulia Putri",
+      "bidan_id": "bdn-001",
+      "judul": "Mengenal Masa Subur",
+      "kategori": "Masa Subur",
+      "isi": "Memberikan edukasi mengenai perkiraan masa subur berdasarkan pencatatan siklus menstruasi.",
+      "tanggal_iso": "2026-12-18",
+      "tanggal_label": "18 Desember 2026"
+    },
+    {
+      "id": "edu-002",
+      "user_id": "usr-002",
+      "pasien_nama": "Rina Marlina",
+      "bidan_id": "bdn-001",
+      "judul": "Pentingnya Mencatat Siklus Menstruasi",
+      "kategori": "Siklus Menstruasi",
+      "isi": "Disarankan untuk mencatat tanggal awal dan akhir menstruasi setiap bulan agar pola siklus dapat dipantau dengan baik.",
+      "tanggal_iso": "2026-12-17",
+      "tanggal_label": "17 Desember 2026"
+    },
+    {
+      "id": "edu-003",
+      "user_id": "usr-003",
+      "pasien_nama": "Salsa Bila",
+      "bidan_id": "bdn-003",
+      "judul": "Menjaga Kesehatan Reproduksi",
+      "kategori": "Kesehatan Reproduksi",
+      "isi": "Menjaga kebersihan area reproduksi dan menerapkan pola hidup sehat untuk mendukung kesehatan tubuh.",
+      "tanggal_iso": "2026-12-16",
+      "tanggal_label": "16 Desember 2026"
+    }
+  ],
+  "cerita": [
+    {
+      "id": "crt-001",
+      "user_id": "usr-001",
+      "penulis": "Aulia Putri",
+      "is_anonim": true,
+      "judul": "Pengalaman 6 bulan promil dengan pola hidup sehat",
+      "konten": "Bulan ke-6 promil. Mulai perbaiki jam tidur, makan seimbang, dan catat masa subur bareng pasangan. Saling baca cerita di sini bikin berasa nggak sendirian.",
+      "kategori": "Promil",
+      "waktu_label": "2 jam",
+      "tanggal_iso": "2026-12-15",
+      "tanggal_label": "15 Des 2026",
+      "jumlah_suka": 128,
+      "jumlah_simpan": 19,
+      "comments": [
+        {
+          "id": "cmt-001",
+          "user_id": "usr-002",
+          "penulis": "Rina Marlina",
+          "is_anonim": false,
+          "waktu_label": "1 jam",
+          "isi": "Semangat ya kak, pelan-pelan pasti membaik."
+        }
+      ]
+    },
+    {
+      "id": "crt-002",
+      "user_id": "usr-002",
+      "penulis": "Rina Marlina",
+      "is_anonim": false,
+      "judul": "Tips mengatasi nyeri haid di hari pertama",
+      "konten": "Akhirnya rutin kompres hangat dan minum air hangat setiap hari pertama haid. Nyeri perut bawah terasa jauh lebih ringan.",
+      "kategori": "Menstruasi",
+      "waktu_label": "5 jam",
+      "tanggal_iso": "2026-12-16",
+      "tanggal_label": "16 Des 2026",
+      "jumlah_suka": 96,
+      "jumlah_simpan": 14,
+      "comments": [
+        {
+          "id": "cmt-002",
+          "user_id": "usr-004",
+          "penulis": "Nadia Amelia",
+          "is_anonim": true,
+          "waktu_label": "3 jam",
+          "isi": "Terima kasih tipsnya, sangat membantu."
+        }
+      ]
+    },
+    {
+      "id": "crt-003",
+      "user_id": "usr-004",
+      "penulis": "Nadia Amelia",
+      "is_anonim": true,
+      "judul": "Pertama kali coba skrining PCOS di Ovulla",
+      "konten": "Akhirnya periksa ke dokter setelah siklus haid sering telat. Skrining awal di Ovulla bikin aku lebih siap menjelaskan keluhan saat konsultasi.",
+      "kategori": "PCOS",
+      "waktu_label": "kemarin",
+      "tanggal_iso": "2026-12-17",
+      "tanggal_label": "17 Des 2026",
+      "jumlah_suka": 74,
+      "jumlah_simpan": 11,
+      "comments": []
+    }
+  ],
+  "pertanyaan_screening": [
+    {
+      "id": "q-pcos-01",
+      "jenis": "pcos",
+      "urutan_fitur": 0,
+      "feature_key": "kista_ovarium",
+      "teks": "Apakah kamu memiliki riwayat kista ovarium?",
+      "tipe_input": "pilihan",
+      "opsi": "0=Tidak Tahu, 1=Tidak, 2=Ya"
+    },
+    {
+      "id": "q-pcos-02",
+      "jenis": "pcos",
+      "urutan_fitur": 1,
+      "feature_key": "mood_swing_haid",
+      "teks": "Bagaimana perubahan suasana hati (mood swing) saat haid?",
+      "tipe_input": "pilihan",
+      "opsi": "0=Extreme, 1=High, 2=Medium, 3=Normal"
+    },
+    {
+      "id": "q-pcos-03",
+      "jenis": "pcos",
+      "urutan_fitur": 2,
+      "feature_key": "stres_mental",
+      "teks": "Apakah kamu mengalami stres mental?",
+      "tipe_input": "pilihan",
+      "opsi": "0=Tidak, 1=Ya"
+    },
+    {
+      "id": "q-pcos-04",
+      "jenis": "pcos",
+      "urutan_fitur": 3,
+      "feature_key": "insomnia",
+      "teks": "Apakah kamu mengalami insomnia atau sulit tidur?",
+      "tipe_input": "pilihan",
+      "opsi": "0=Tidak, 1=Ya"
+    },
+    {
+      "id": "q-pcos-05",
+      "jenis": "pcos",
+      "urutan_fitur": 4,
+      "feature_key": "bmi",
+      "teks": "Berapa nilai BMI (Indeks Massa Tubuh) kamu saat ini?",
+      "tipe_input": "angka",
+      "opsi": "Input Angka"
+    },
+    {
+      "id": "q-fert-01",
+      "jenis": "kesuburan",
+      "urutan_fitur": 0,
+      "feature_key": "usia_pria",
+      "teks": "Masukkan Usia (tahun)",
+      "tipe_input": "angka",
+      "opsi": "Input Angka"
+    },
+    {
+      "id": "q-fert-02",
+      "jenis": "kesuburan",
+      "urutan_fitur": 1,
+      "feature_key": "bmi_pria",
+      "teks": "Masukkan BMI (contoh: 23.5)",
+      "tipe_input": "angka",
+      "opsi": "Input Angka"
+    },
+    {
+      "id": "q-fert-03",
+      "jenis": "kesuburan",
+      "urutan_fitur": 2,
+      "feature_key": "tingkat_stres",
+      "teks": "Masukkan Tingkat Stres (1-10)",
+      "tipe_input": "angka",
+      "opsi": "Input Angka"
+    },
+    {
+      "id": "q-fert-04",
+      "jenis": "kesuburan",
+      "urutan_fitur": 3,
+      "feature_key": "kualitas_tidur",
+      "teks": "Masukkan Jam Tidur / Kualitas",
+      "tipe_input": "angka",
+      "opsi": "Input Angka"
+    },
+    {
+      "id": "q-fert-05",
+      "jenis": "kesuburan",
+      "urutan_fitur": 4,
+      "feature_key": "pria_merokok",
+      "teks": "Apakah Merokok? (0=Tidak, 1=Ya)",
+      "tipe_input": "pilihan",
+      "opsi": "0=Tidak, 1=Ya"
+    },
+    {
+      "id": "q-fert-06",
+      "jenis": "kesuburan",
+      "urutan_fitur": 5,
+      "feature_key": "pria_alkohol",
+      "teks": "Tingkat Alkohol (contoh: 0,1,2,3)",
+      "tipe_input": "pilihan",
+      "opsi": "0, 1, 2, 3"
+    },
+    {
+      "id": "q-fert-07",
+      "jenis": "kesuburan",
+      "urutan_fitur": 6,
+      "feature_key": "pria_olahraga",
+      "teks": "Tingkat Olahraga (contoh: 0,1,2,3)",
+      "tipe_input": "pilihan",
+      "opsi": "0, 1, 2, 3"
+    }
+  ],
+  "hasil_screening": [
+    {
+      "id": "scr-pcos-001",
+      "user_id": "usr-001",
+      "jenis": "pcos",
+      "model_file": "model_ovulla_svm_linear.onnx",
+      "inputs": {
+        "kista_ovarium": 2,
+        "mood_swing_haid": 1,
+        "stres_mental": 1,
+        "insomnia": 0,
+        "bmi": 26.2
+      },
+      "label": "Berpotensi PCOS",
+      "tingkat_risiko": "tinggi",
+      "skor": 8,
+      "skor_maks": 11,
+      "confidence_percent": null,
+      "ringkasan": "Skor gejala sedang, disarankan pantau siklus & konsultasi.",
+      "tanggal_iso": "2026-12-21",
+      "tanggal_label": "21 Des 2026"
+    },
+    {
+      "id": "scr-pcos-002",
+      "user_id": "usr-001",
+      "jenis": "pcos",
+      "model_file": "model_ovulla_svm_linear.onnx",
+      "inputs": {
+        "kista_ovarium": 0,
+        "mood_swing_haid": 2,
+        "stres_mental": 0,
+        "insomnia": 1,
+        "bmi": 23.0
+      },
+      "label": "Terindikasi Ringan",
+      "tingkat_risiko": "sedang",
+      "skor": 3,
+      "skor_maks": 11,
+      "confidence_percent": null,
+      "ringkasan": "Perlu evaluasi lanjutan BMI dan pola tidur.",
+      "tanggal_iso": "2026-12-20",
+      "tanggal_label": "20 Des 2026"
+    },
+    {
+      "id": "scr-fert-001",
+      "user_id": "usr-001",
+      "jenis": "kesuburan",
+      "model_file": "model_fertility_rf.onnx",
+      "inputs": {
+        "usia_pria": 28,
+        "bmi_pria": 22.8,
+        "tingkat_stres": 3,
+        "kualitas_tidur": 7.5,
+        "pria_merokok": 0,
+        "pria_alkohol": 0,
+        "pria_olahraga": 2
+      },
+      "label": "Optimal",
+      "tingkat_risiko": "rendah",
+      "skor": 0,
+      "skor_maks": 11,
+      "confidence_percent": null,
+      "ringkasan": "Indikator kesuburan dalam rentang baik.",
+      "tanggal_iso": "2026-12-21",
+      "tanggal_label": "21 Des 2026"
+    },
+    {
+      "id": "scr-fert-002",
+      "user_id": "usr-001",
+      "jenis": "kesuburan",
+      "model_file": "model_fertility_rf.onnx",
+      "inputs": {
+        "usia_pria": 32,
+        "bmi_pria": 26.5,
+        "tingkat_stres": 7,
+        "kualitas_tidur": 5.5,
+        "pria_merokok": 1,
+        "pria_alkohol": 1,
+        "pria_olahraga": 0
+      },
+      "label": "Perlu Pemantauan",
+      "tingkat_risiko": "tinggi",
+      "skor": 7,
+      "skor_maks": 11,
+      "confidence_percent": null,
+      "ringkasan": "Catat kembali setelah penyesuaian gaya hidup.",
+      "tanggal_iso": "2026-12-20",
+      "tanggal_label": "20 Des 2026"
+    }
+  ]
+}

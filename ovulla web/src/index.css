@@ -1,0 +1,80 @@
+:root {
+  --ovulla-navy: #011837;
+  --ovulla-navy-soft: #131d32;
+  --ovulla-pink: #dc2e68;
+  --ovulla-pink-bright: #fd36ab;
+  --ovulla-pink-soft: #fff2f6;
+  --ovulla-pink-badge: #fce4ec;
+  --ovulla-blue-tint: #f4f8fc;
+  --ovulla-border: #f0e4e9;
+  --ovulla-slate: #475569;
+  --ovulla-muted: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fff5f7;
+  color: var(--ovulla-navy-soft);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+@media (max-width: 900px) {
+  .ovulla-hero-grid {
+    grid-template-columns: 1fr !important;
+    text-align: center;
+  }
+
+  .ovulla-hero-grid .ovulla-hero-actions,
+  .ovulla-hero-grid .ovulla-hero-note {
+    justify-content: center;
+  }
+
+  .ovulla-feature-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .ovulla-advantage-grid {
+    grid-template-columns: 1fr !important;
+    gap: 36px !important;
+  }
+
+  .ovulla-nav-links {
+    display: none !important;
+  }
+
+  .ovulla-dashboard-shell {
+    flex-direction: column !important;
+  }
+
+  .ovulla-sidebar {
+    width: 100% !important;
+    height: auto !important;
+    position: relative !important;
+  }
+
+  .ovulla-sidebar-nav {
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+  }
+
+  .ovulla-main {
+    padding: 20px !important;
+  }
+}
